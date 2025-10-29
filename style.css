@@ -1,0 +1,92 @@
+ /* --- Estilos generales --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f5ff;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+header {
+    background-color: #ffcb77;
+    color: #333;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 5px solid #ffb347;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.subtitulo {
+    font-size: 1.2em;
+    font-style: italic;
+    color: #555;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 40px;
+}
+
+/* --- Tarjetas (secciones de contenido) --- */
+.card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 25px;
+    line-height: 1.7;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* Colores por sección */
+.historia {
+    background-color: #fff7d1;
+    border-left: 8px solid #f4b400;
+}
+
+.platos {
+    background-color: #e0ffe0;
+    border-left: 8px solid #4caf50;
+}
+
+.bailes {
+    background-color: #d0e8ff;
+    border-left: 8px solid #1976d2;
+}
+
+.personajes {
+    background-color: #ffe0f0;
+    border-left: 8px solid #e91e63;
+}
+
+/* --- Imagen --- */
+.imagen {
+    grid-column: span 2;
+    text-align: center;
+}
+
+.imagen img {
+    width: 80%;
+    max-width: 800px;
+    border-radius: 15px;
+    border: 5px solid #ccc;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    font-size: 0.9em;
+}
